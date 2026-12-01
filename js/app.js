@@ -8,11 +8,11 @@ class MetaTagManager {
         this.baseUrl = 'https://www.designhavenbuild.com/';
         this.pageMetadata = {
             home: {
-                title: 'North Atlanta Renovation Contractor | Haven Design & Build',
+                title: 'Marietta GA Home Renovation Contractor | Haven Design & Build',
                 description: 'Haven Design & Build remodels kitchens, bathrooms, basements and outdoor spaces in Marietta and North Atlanta, with select commercial renovations.',
-                ogTitle: 'Haven Design & Build LLC | Marietta Renovation Contractor',
-                ogDescription: 'Residential and commercial design-build remodeling in Marietta, Cobb County, and greater Atlanta.',
-                ogImage: 'https://www.designhavenbuild.com/images/modern_living.jpg',
+                ogTitle: 'Marietta GA Home Renovation Contractor | Haven Design & Build',
+                ogDescription: 'Residential and commercial design-build remodeling across North Atlanta, Marietta, Cobb County, Cherokee County, and surrounding areas.',
+                ogImage: 'https://www.designhavenbuild.com/images/bridgemill-garage-addition-01.webp',
                 url: 'https://www.designhavenbuild.com/'
             },
             services: {
